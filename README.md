@@ -16,7 +16,6 @@ chmod +x /path/to/your-repo/.git/hooks/pre-commit
 ```
 
 ## Example
-![commit-guard blocking a commit with conflict markers](images/block-commit.png)
 ```
 $ git commit -m "update"
 Error: Merge conflict markers found in app.js
