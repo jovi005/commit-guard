@@ -20,7 +20,7 @@ chmod +x /path/to/your-repo/.git/hooks/pre-commit
 ```
 $ git commit -m "update"
 Error: Merge conflict markers found in app.js
-Commit blocked by commit-guard.
+Commit rejected by commit-guard.
 ```
 
 ## Built with
