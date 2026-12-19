@@ -8,6 +8,11 @@ for file in $FILES; do
         echo "Error: Merge conflict markers found in $file"
         FAILED=1
     fi
+
+    if [[ "$(basename "$file")" == ".env" ]]; then
+        echo "Error: $file may contain secrets. Don't commit .env files."
+        FAILED=1
+    fi
 done
 
 if [ $FAILED -eq 1 ]; then
